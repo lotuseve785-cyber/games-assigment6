@@ -1,0 +1,349 @@
+            /*fonts*/
+.chakra-petch-light {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.chakra-petch-regular {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.chakra-petch-medium {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.chakra-petch-semibold {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.chakra-petch-bold {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.chakra-petch-light-italic {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.chakra-petch-regular-italic {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.chakra-petch-medium-italic {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.chakra-petch-semibold-italic {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.chakra-petch-bold-italic {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.days-one-regular {
+    font-family: "Days One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+         /*global style*/
+:root {
+    --primary-color: #cbfe1c;
+    --dark-color: #0b0e13;
+    --color-light: #f3f3f3;
+    --color-gray-800: oklch(27.8% .033 256.848);
+    --color-gray-400: oklch(70.7% .022 261.325);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-gray-900:oklch(21% .034 264.665);
+    --color-gray-700: oklch(37.3% .034 259.733);
+    --color-green-400: #06df72;
+
+}
+*::selection{
+    background-color: var(--primary-color);
+}
+ul li{
+    list-style-type: none;
+
+}
+a{
+    text-decoration: none;
+    margin-left: -25px;
+}
+i:hover,
+a:hover{
+    color: var(--primary-color);
+}
+.space{
+    letter-spacing: 3px;
+}
+
+       /* classes styling*/
+       /* class font family*/
+.f-family1{
+    font-family: "Days One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.f-family2{
+     font-family: "Chakra Petch", sans-serif;
+    font-weight: 300;
+    font-style: normal;    
+}
+/*background classes*/
+
+.bg-black{
+    background-color: #0b0e13;
+}
+.bg-2{
+    background-color: var(--color-gray-900);
+}
+
+.bg{
+    background-color: var(--dark-color);
+}
+.bg-gray-700{
+    background-color: var(--color-gray-700);
+}
+
+.bg-item{
+    background-color: var(--color-gray-800);
+}
+.bg-green{
+  background-color: #cbfe1c;
+}
+.gradient-bg {
+  background: linear-gradient(to right,#cbfe1c,#06df72);
+}
+
+    /*text color*/
+
+.primary{
+    color: var(--primary-color);
+}
+.gray-900{
+    color: var(--color-gray-900);
+}
+.text-color{
+    color: var(--color-gray-400);
+    font-size: 14px;
+    font-weight: 400;
+}
+.black{
+    color: black;
+}
+
+
+/*border*/
+
+.border-gray-600{
+    border:2px solid var(--color-gray-600)
+}
+
+/*section games*/
+.games .top-text span::before{
+        content: "";
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+  background: linear-gradient(to left,#cbfe1c,rgb(65, 65, 65) );
+
+}
+.games .top-text span::after{
+     content: "";
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: linear-gradient(to right,#cbfe1c,rgb(65, 65, 65) );
+}
+
+
+
+
+/*section contact us*/
+#contact .top-text span::before {
+    content: "";
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+  background: linear-gradient(to left,#cbfe1c,rgb(65, 65, 65) );
+}
+#contact .top-text span::after {
+    content: "";
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: linear-gradient(to right,#cbfe1c,rgb(65, 65, 65) );
+}
+
+#contact .icon{
+    margin-top: -20px;
+}
+.icon i{
+    padding: 10px;
+
+}
+.Join .icon i{
+     width: 50px;
+     height: 50px;
+     padding: 10px;
+     font-size: 25px;
+     border-radius: 50px;
+}
+.Join .icon i:hover{
+    background: linear-gradient(rgba(77, 76, 76, 0.747));
+}
+
+/*form*/
+input:hover{
+    border: 2px solid #cbfe1c;
+}
+
+
+
+h4{
+      font-family: "Days One", sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+nav.navbar {
+    background-color: var(--dark-color);
+}
+
+a.navbar-brand {
+    color: var(--primary-color);
+    font-size: 20px;
+    
+   
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--primary-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--color-light);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-color);
+}
+
+
+section.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.795)), url(../image/hero-bg-H6PoyNYD.jpg);
+    background-attachment: scroll;
+    background-position: center;   
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+nav.navbar .btn {
+    background-color: var(--primary-color);
+    color: black;
+    font-weight: 900;
+}
+
+
+h1 {
+    font-family: "Days One", sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    color: var(--color-light);
+}
+
+h1 span {
+    color: var(--primary-color);
+}
+
+section .hero-text p {
+    color: rgb(204, 204, 204);
+ 
+}
+.liner img{
+   
+    margin-top: 5px;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+.liner{
+    width: 470px;
+   border-radius: 20px;
+   background: linear-gradient(to right,#cbfe1c,#06df72);
+
+
+}
+
+
+ 
+
+section.team {
+    background-color: var(--dark-color);
+}
+
+
+.team .top-text span {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2px;
+
+    color: var(--primary-color);
+}
+
+.team .top-text span::before {
+    content: "";
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 5px;
+    background-color: #cbfe1c;
+}
+
+.team .top-text h2 {
+    font-family: "Days One", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    text-shadow: 0 0 5px rgb(51, 51, 51);
+}
+
+.team .col-3 h3 {
+    font-family: "Days One", sans-serif;
+
+}
+
+p.pro {
+    color: var(--primary-color);
+}
+
+.gamer {
+
+    filter: grayscale(100%);
+    transition: 0.5s ease;
+}
+
+
